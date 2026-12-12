@@ -13,6 +13,4 @@ Staff ML engineer working on on-device computer vision: small, quantized models 
 - [bts-fully-tf](https://github.com/saeid-h/bts-fully-tf) - TensorFlow port of BTS monocular depth estimation
 - [pi-motion-game-console](https://github.com/saeid-h/pi-motion-game-console) - camera-based motion game console on a Raspberry Pi 3B
 
-Publications: [Google Scholar](https://scholar.google.com/citations?user=liRKp_AAAAAJ)
-
 Projects here are personal and built in my own time.
